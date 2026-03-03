@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  breseq:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: breseq:latest
+    volumes:
+      - /Users/javierl/Documents/ensambles/ensav1/src:/data
+      - ./output:/output
+    working_dir: /data
+    command: ["--help"]

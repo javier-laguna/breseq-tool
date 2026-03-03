@@ -1,0 +1,30 @@
+# Resultados de breseq
+output/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Python (por si se usa en el proyecto)
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.egg-info/
+.eggs/
+venv/
+.venv/
+env/
+
+# Logs y temporales
+*.log
+*.tmp
+.cache/
